@@ -8,7 +8,7 @@ pipeline {
         }
         stage('Analyse & Test') {
             steps {
-                bat 'flutter --version'
+                bat '"C:\\src\\flutter\\bin\\flutter.bat" --version'
             }
         }
     }
